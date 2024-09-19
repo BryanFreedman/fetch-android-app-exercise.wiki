@@ -3,7 +3,7 @@
 
 * Selection made using a spinner
 * Options are stored as strings to accommodate “All List ID’s” option.
-* Defaults to show all, and recycler displays allItems
+* Defaults to show all items, and recycler displays allItems
 * If selection is made, “else” block calls filterItemsByListId (first converts string to integer) to filter the items based on the selected listId
 
 
