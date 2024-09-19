@@ -19,7 +19,7 @@
 * * (Android 15, API 35 - rel. 9/3/2024 VERY EARLY, focus on backwards compatibility - Android 7.0 Nougat, API 24 is supported on 97.4% of devices), run on API 35 Emulator
 * Built with **Java** or Kotlin
 * Internet connectivity for API GET call
-* Retrofit
+* * Retrofit
 * Sorting algorithm for grouping
 * Filtering/search system 
 
