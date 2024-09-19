@@ -24,12 +24,12 @@
 * Filtering/search system 
 
 **Basic data path:**
-* API GET retrieves JSON
-* JSON is parsed 
-* Blank/null items are filtered out
-* Sort by listId
-* Sort by name
-* Populate thumbnail cards in final order
+1. API GET retrieves JSON
+1. JSON is parsed 
+1. Blank/null items are filtered out
+1. Sort by listId
+1. Sort by name
+1. Populate thumbnail cards in final order
 
 
 
