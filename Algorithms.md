@@ -8,29 +8,38 @@
 
 
 
-### SORTING:
+### SORTING BUILD LOG:
 * Solution 1:
-* * Using lexi comparator failed to recognize that (example Item 280 was higher than Item 29)
+* * Using lexical comparator failed to recognize that (example) Item 280 was higher than Item 29
 * Solution 2: 
-* * Trims “Item “ from string and compares integers, but does not account for alternate names like “Product”
+* * Trims “Item “ from string and compares integers
+* * Fails to account for alternate names like “Product 10”
 * Solution 3: 
-* * Two directions: either prioritize the number, or prioritize the prefix? I choose to prioritize the number so that Product 1 precedes Item 2, even though “I” comes before “P”. 
-* * Ensures robustness against formatting changes or misspelling. Though could I not have used the ID number? Perhaps there is an internal importance to sorting by the Item Name rather than the corresponding ID. 	
-* * Use string builder to read the text, determine if the text is a number, add to string, and stop once a non-number character or the end is reached. The compare the emergent numbers
+* * Two directions: 
+* * * Either prioritize the number, or prioritize the prefix
+* * * Solution 3 prioritizes the number so that Product 1 precedes Item 2, even though “I” comes before “P”. 
+* * * Goal was to provide robustness against formatting changes or misspelling. 
+* * Use string builder to read the text, determine if the text is a number, add to string, and stop once a non-number character or the end is reached. Then compare the emergent numbers
 
-<br>**Solution 4 FINAL: Prioritize lexical sorting in case plain language items are used like “shampoo” or “coffee”**
+EMERGENT QUESTIONS: 
+<br> If I'm prioritizing the number, couldn't I just have used the ID number? Perhaps there is an internal importance to sorting by the Item Name rather than the corresponding ID. 	
+
+
+<br>**Solution 4 FINAL: 
+<br> Prioritize lexical sorting in case plain language items are used like “shampoo” or “coffee." As Fetch deals with consumer products, I will likely need to sort in a way that is best for a consumer user**
 * Extract letters and compare, then extract numbers and compare. This allows for Shampoo 31 and Shampoo 300 to be sorted, as well as ensuring they both come before TV 1. 
 * ISSUE: what if an item begins with a number? For example 123 shampoo? 
-* * Resolution: I will prioritize item alphabeticals over numbers, 123 shampoo will come after shampoo 1. This will ensure better grouping in a consumer exploration setting. 
+* * **Resolution: I will prioritize item alphabeticals over numbers, 123 shampoo will come after shampoo 1. This will ensure better grouping in a consumer exploration setting.** 
 
 
 
 
 
-### SEARCH:
+### SEARCH BUILD LOG:
 Solution 1: Search by ID
 * Does not account for implied use of customer searching for product
-Solution 2: Search by both name and ID
+
+<br>**Solution 2: Search by both name and ID**
 * Search Bar Initialization:
 * The searchEditText is initialized in the onCreate method. It listens for user input with the TextWatcher, monitoring changes in the EditText (search bar).
 * TextWatcher:
