@@ -3,14 +3,16 @@
 **Exercise Reference:** ​​https://fetch-hiring.s3.amazonaws.com/mobile.html
 
 **User stories:**
-**MVP:**
-* User must be able to view the list of items stored at https://fetch-hiring.s3.amazonaws.com/hiring.json in a way that is easy to read
-* User must be able to see results grouped by “listId” and in order of “name”
-* User should not see items with blank or null “names”
-**Nice to haves:**
-* Follow Fetch design language (see STYLING doc)
-* List ID filtering
-* Search bar
+
+* **MVP:**
+* * User must be able to view the list of items stored at https://fetch-hiring.s3.amazonaws.com/hiring.json in a way that is easy to read
+* * User must be able to see results grouped by “listId” and in order of “name”
+* * User should not see items with blank or null “names”
+
+* **Nice to haves:**
+* * Follow Fetch design language (see STYLING doc)
+* * List ID filtering
+* * Search bar
 
 **Build requirements:**
 * Native Android App that supports current OS release 
